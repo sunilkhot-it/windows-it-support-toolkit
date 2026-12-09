@@ -30,3 +30,10 @@ TcpTestSucceeded : True
 ```
 
 A failed TCP check tells you that the selected endpoint and port could not be reached from this machine. Verify that you chose the intended port and that the destination service is listening before investigating the network.
+
+## Troubleshooting example · Wi-Fi is connected but a site will not load
+
+1. Run `Get-NetIPConfiguration` and check that the Wi-Fi adapter has an IP address and a default gateway.
+2. Run `Resolve-DnsName example.com` to see whether the hostname resolves. Use the affected service’s approved hostname for a real ticket.
+3. Run `.\Get-SupportDiagnostics.ps1 -Target example.com -Port 443` and check `TcpTestSucceeded`.
+4. If DNS resolves and TCP succeeds, check whether the problem is specific to the affected site, browser, or proxy. If TCP fails, test another approved endpoint to narrow the scope.
