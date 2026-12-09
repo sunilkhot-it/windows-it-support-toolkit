@@ -1,0 +1,6 @@
+"Check","Status","Details"
+"Windows version","Info","Microsoft Windows 11 Pro | Version 10.0.26100 | Build 26100"
+"System drive space","OK","82.0 GB free (35.2%)"
+"Active IPv4 adapters","OK","1 active adapter(s) with IPv4. 1 with an IPv4 default gateway."
+"DNS resolution","OK","Resolved www.microsoft.com (IPv4)."
+"TCP port 443 reachability","OK","TCP connection to www.microsoft.com on port 443 succeeded: True"
